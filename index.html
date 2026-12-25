@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Birthday Surprise for Aboudy ❤️</title>
+<style>
+:root{--red:#76151d;--cream:#fff1e5;--pink:#ffd7d7}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#fff;font-family:Georgia,'Trebuchet MS',sans-serif;
+background:radial-gradient(ellipse at 50% 40%,#a52b32 0,#76151d 55%,#4d0c13 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:repeating-linear-gradient(0deg,transparent 0 3px,#f6c9b5 4px,transparent 5px),repeating-linear-gradient(90deg,transparent 0 5px,#f6c9b5 6px,transparent 7px)}
+.web{position:fixed;width:220px;height:220px;opacity:.55;pointer-events:none}
+.web:before,.web:after{content:"";position:absolute;inset:0;border:1px solid #ffe9df;border-radius:50%;transform:scaleX(.5)}
+.web:after{transform:scaleY(.5)}
+.web i{position:absolute;left:50%;top:0;width:1px;height:100%;background:#ffe9df;transform-origin:center}
+.web i:nth-child(1){transform:rotate(0deg)}.web i:nth-child(2){transform:rotate(45deg)}.web i:nth-child(3){transform:rotate(90deg)}.web i:nth-child(4){transform:rotate(135deg)}
+.web b{position:absolute;inset:18%;border:1px solid #ffe9df;border-radius:50%}.web b:nth-of-type(2){inset:36%}
+.top{top:-65px;left:-65px}.bottom{right:-75px;bottom:-75px;transform:rotate(35deg)}
+.corner{position:fixed;font-size:clamp(25px,5vw,48px);filter:drop-shadow(0 3px 3px #300);pointer-events:none}
+.c1{top:15px;right:18px}.c2{bottom:16px;left:18px}
+
+.spidey{position:fixed;width:clamp(88px,14vw,175px);height:auto;z-index:1;pointer-events:none;filter:drop-shadow(0 7px 8px #25070b88);opacity:.96}
+.spidey-left{left:clamp(-35px,1vw,18px);bottom:5%;transform:rotate(-8deg)}
+.spidey-right{right:clamp(-35px,1vw,18px);top:17%;transform:rotate(8deg)}
+@media(max-width:600px){.spidey{width:clamp(66px,19vw,105px);opacity:.82}.spidey-left{bottom:3%}.spidey-right{top:13%}}
+
+main{width:min(92%,760px);min-height:100vh;margin:auto;display:grid;place-items:center;padding:35px 0;position:relative}
+.panel{text-align:center;width:100%;animation:appear .8s ease both}
+h1{font-size:clamp(2rem,7vw,3.5rem);margin:0 0 18px;text-shadow:0 4px 0 #4c0c12,0 8px 18px #39080c}
+p{line-height:1.7}
+button{border:0;border-radius:30px;padding:13px 27px;background:linear-gradient(135deg,#fff0e7,#ffcaca);color:#6b1119;font-weight:bold;font-size:1rem;cursor:pointer;box-shadow:0 5px 0 #4b0b12,0 10px 20px #31070a66;transition:.18s}
+button:hover{transform:translateY(-2px);filter:brightness(1.05)}
+button:active{transform:translateY(3px);box-shadow:0 2px 0 #4b0b12}
+.hidden{display:none!important}
+.subtitle{font-size:1.1rem;color:#ffe2d8}
+.gamebox{max-width:620px;margin:18px auto 0;background:#4d0c13aa;border:1px solid #ffd8d866;border-radius:18px;padding:15px}
+.hud{display:flex;justify-content:space-between;gap:10px;font-weight:bold;color:#ffe9df;margin:0 4px 10px}
+#arena{height:310px;position:relative;overflow:hidden;border-radius:12px;background:linear-gradient(145deg,#8e252d,#5b1018);border:1px solid #f9d4c5;touch-action:manipulation}
+.spider{position:absolute;border:0;background:transparent;padding:0;font-size:34px;box-shadow:none;filter:drop-shadow(0 3px 2px #32070a);animation:bob .7s infinite alternate}
+.spider:hover{transform:scale(1.15)}
+.note{font-size:.9rem;color:#ffe1d7;margin:12px 0 0}
+
+.photo-frame{width:min(100%,520px);margin:18px auto 24px;padding:9px;background:#fff1e5;border:2px solid #f4c6b9;border-radius:18px;box-shadow:0 10px 30px #31070a77;overflow:hidden}
+.photo-frame img{display:block;width:100%;max-height:62vh;object-fit:contain;border-radius:10px}
+\n.letter{background:#fff1e5;color:#5b1820;border-radius:12px;padding:clamp(18px,5vw,34px);max-width:650px;margin:22px auto;box-shadow:0 10px 30px #31070a77;border:2px solid #f4c6b9;transform:rotate(-.4deg)}
+.letter p{font-family:'Trebuchet MS',sans-serif;font-size:clamp(1.02rem,3.5vw,1.25rem);line-height:2;margin:0;white-space:pre-wrap}
+.stars{font-size:27px;letter-spacing:7px;margin:15px 0}
+.footer{font-size:.85rem;color:#ffd8ce;margin-top:20px}
+.confetti{position:fixed;top:-20px;font-size:20px;animation:fall 4s linear forwards;pointer-events:none;z-index:5}
+@keyframes fall{to{transform:translateY(110vh) rotate(600deg);opacity:.2}}
+@keyframes bob{to{margin-top:7px}}
+@keyframes appear{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:480px){#arena{height:280px}.web{width:150px;height:150px}.letter p{line-height:1.8}}
+</style>
+</head>
+<body>
+
+<!-- Decorative Spider-Man-style side characters -->
+<svg class="spidey spidey-left" viewBox="0 0 180 260" aria-hidden="true">
+  <defs>
+    <pattern id="webPatternA" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M0 0L18 18M18 0L0 18M9 0V18M0 9H18" stroke="#35101a" stroke-width="1" opacity=".65"/>
+    </pattern>
+  </defs>
+  <path d="M72 105 C42 115 24 146 17 184 L48 194 L67 157 L58 224 L111 224 L104 157 L132 194 L160 179 C143 139 119 113 96 105Z" fill="#14549a" stroke="#071d43" stroke-width="5"/>
+  <path d="M70 104L96 104L113 155L88 178L59 151Z" fill="#d92332" stroke="#65121d" stroke-width="4"/>
+  <path d="M62 32 Q88 3 117 31 Q132 55 113 91 Q94 116 69 92 Q48 65 62 32Z" fill="#d92332" stroke="#65121d" stroke-width="5"/>
+  <path d="M59 47Q87 70 121 45M56 62Q88 85 119 61M67 24L105 99M115 24L69 99M48 62L128 62" fill="none" stroke="#65121d" stroke-width="2" opacity=".9"/>
+  <path d="M68 59Q78 45 88 59L83 76Q73 79 68 59ZM96 59Q107 45 117 59L111 76Q101 79 96 59Z" fill="#fff" stroke="#17233e" stroke-width="3"/>
+  <path d="M24 183L48 194L58 224L35 244L12 228Z" fill="#d92332" stroke="#65121d" stroke-width="4"/>
+  <path d="M132 194L160 179L174 205L149 236L111 224Z" fill="#d92332" stroke="#65121d" stroke-width="4"/>
+  <path d="M72 105 C42 115 24 146 17 184 L48 194 L67 157 L58 224 L111 224 L104 157 L132 194 L160 179 C143 139 119 113 96 105Z" fill="url(#webPatternA)" opacity=".45"/>
+</svg>
+<svg class="spidey spidey-right" viewBox="0 0 180 260" aria-hidden="true">
+  <g transform="translate(180 0) scale(-1 1)">
+    <path d="M72 105 C42 115 24 146 17 184 L48 194 L67 157 L58 224 L111 224 L104 157 L132 194 L160 179 C143 139 119 113 96 105Z" fill="#14549a" stroke="#071d43" stroke-width="5"/>
+    <path d="M70 104L96 104L113 155L88 178L59 151Z" fill="#d92332" stroke="#65121d" stroke-width="4"/>
+    <path d="M62 32 Q88 3 117 31 Q132 55 113 91 Q94 116 69 92 Q48 65 62 32Z" fill="#d92332" stroke="#65121d" stroke-width="5"/>
+    <path d="M59 47Q87 70 121 45M56 62Q88 85 119 61M67 24L105 99M115 24L69 99M48 62L128 62" fill="none" stroke="#65121d" stroke-width="2"/>
+    <path d="M68 59Q78 45 88 59L83 76Q73 79 68 59ZM96 59Q107 45 117 59L111 76Q101 79 96 59Z" fill="#fff" stroke="#17233e" stroke-width="3"/>
+  </g>
+</svg>
+<div class="web top"><i></i><i></i><i></i><i></i><b></b><b></b></div>
+<div class="web bottom"><i></i><i></i><i></i><i></i><b></b><b></b></div>
+<div class="corner c1">🕸️</div><div class="corner c2">🕷️</div>
+<main>
+<section class="panel" id="welcome">
+  <div class="stars">✦ ✧ ✦</div>
+  <h1>I have something special for you...</h1>
+  <p class="subtitle">A little birthday surprise is waiting, Aboudy! ❤️</p>
+  <button id="startBtn">Open your surprise 💌</button>
+</section>
+
+<section class="panel hidden" id="intro">
+  <h1>But first...</h1>
+  <p class="subtitle">Let's play a little game! Catch 10 spiders to unlock your birthday surprise 🕷️</p>
+  <button id="gameBtn">Start the game! 🎮</button>
+</section>
+
+<section class="panel hidden" id="game">
+  <h1>Catch the spiders!!</h1>
+  <p class="subtitle">Tap the spiders before they disappear!</p>
+  <div class="gamebox">
+    <div class="hud"><span>Score: <span id="score">0</span> / 10</span><span>🕷️ Good luck!</span></div>
+    <div id="arena" aria-label="Spider catching game"></div>
+    <p class="note">Catch 10 spiders to see your surprise ❤️</p>
+  </div>
+</section>
+
+
+<section class="panel hidden" id="photo">
+  <div class="stars">🕷️ ❤️ 🕸️</div>
+  <h1>One special moment...</h1>
+  <p class="subtitle">Before you open your birthday message, here's a little picture for you ❤️</p>
+  <div class="photo-frame">
+    <img src="aboudy_spiderman_photo.png" alt="A special Spider-Man-inspired picture">
+  </div>
+  <button id="letterBtn">Open your birthday letter 💌</button>
+</section>
+
+<section class="panel hidden" id="birthday">
+  <div class="stars">🎂 ✨ 🎉</div>
+  <h1>Happy Birthday!!</h1>
+  <div class="letter">
+    <p>كل سنه وانت طيب يا عبودي يقلب مامي وعقبال مليون سنه وانت بصحه وسعاده ومحقق كل اللي نفسك فيه يقلب مامي دايما سوا انا وانت وليزي ونوسه وبويكا وعطعوط يثغنون واشوفك احسن الناس يقلب مامي وعيون مامي وكبده مامي حبك اوييي😍❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️🎂🥰🥰🥰🥳🥳🥳</p>
+  </div>
+  <div class="stars">❤️ 🥰 ❤️</div>
+  <p class="subtitle">Made with lots of love, just for you!</p>
+  <button onclick="celebrate()">Celebrate again! 🎊</button>
+  <div class="footer">Your birthday surprise ❤️</div>
+</section>
+</main>
+<script>
+const sections=['welcome','intro','game','photo','birthday'];
+function show(id){sections.forEach(s=>document.getElementById(s).classList.toggle('hidden',s!==id))}
+document.getElementById('startBtn').addEventListener('click',()=>show('intro'));
+
+document.getElementById('gameBtn').addEventListener('click',()=>{show('game');startGame()});
+
+document.getElementById('letterBtn').addEventListener('click',()=>{show('birthday');celebrate()});
+
+let score=0, spawnTimer;
+const arena=document.getElementById('arena');
+function startGame(){score=0;document.getElementById('score').textContent=score;arena.innerHTML='';clearInterval(spawnTimer);spawnSpider();spawnTimer=setInterval(spawnSpider,850)}
+function spawnSpider(){
+ if(score>=10)return;
+ const s=document.createElement('button');s.className='spider';s.textContent='🕷️';s.setAttribute('aria-label','Catch spider');
+ const maxX=Math.max(0,arena.clientWidth-48),maxY=Math.max(0,arena.clientHeight-52);
+ s.style.left=Math.random()*maxX+'px';s.style.top=Math.random()*maxY+'px';
+ s.addEventListener('click',()=>{if(s.dataset.hit)return;s.dataset.hit='1';score++;document.getElementById('score').textContent=score;s.remove();if(score>=10){clearInterval(spawnTimer);setTimeout(()=>show('photo'),450)}});
+ arena.appendChild(s);setTimeout(()=>s.remove(),1700);
+}
+function celebrate(){for(let i=0;i<45;i++){const e=document.createElement('span');e.className='confetti';e.textContent=['❤️','🎉','✨','🥳','🎂'][Math.floor(Math.random()*5)];e.style.left=Math.random()*100+'vw';e.style.animationDuration=(2.5+Math.random()*2)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),5000)}}
+</script>
+</body>
+</html>
